@@ -27,6 +27,10 @@
 <a href="https://github.com/pt-hall-of-fans"> @pt-hall-of-fans 
  </a>: $\color{#8725AA}{\text{pts Crazyblox}}$
 </p>
+  </p>
+<a href="https://github.com/pony-town-nominations"> @pony-town-nominations
+ </a>: $\color{#8725AA}{\text{pts Crazyblox}}$
+</p>
 </p>
 </div>  
 <div align="center">
