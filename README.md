@@ -31,6 +31,10 @@
 <a href="https://github.com/pony-town-nominations"> @pony-town-nominations
  </a>: $\color{#8725AA}{\text{pts Crazyblox}}$
 </p>
+    </p>
+<a href="https://github.com/juminotown"> @juminotown
+ </a>: $\color{#8725AA}{\text{ponytowns Crazyblox!!}}$
+</p>
 </p>
 </div>  
 <div align="center">
