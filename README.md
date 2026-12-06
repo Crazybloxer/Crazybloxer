@@ -1,5 +1,5 @@
 <div align="center"><details close="">
-  <summary> <g-emoji class="g-emoji" alias="spades">🌀</g-emoji> $\color{#8725AA}{\text{titles}}$ </summary>
+  <summary> <g-emoji class="g-emoji" alias="spades">🌀</g-emoji> $\color{#8725AA}{\text{nominations}}$ </summary>
   </p>
 <a href="https://github.com/pt-everypony"> @pt-everypony
  </a>: $\color{#8725AA}{\text{ponytowns crazyblox and heavykin}}$
