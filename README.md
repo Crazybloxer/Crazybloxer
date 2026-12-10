@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-97c7-gradientmap.pro.png" alt="me" width="550">
+
 <div align="center"><details close="">
   <summary> <g-emoji class="g-emoji" alias="spades">🌀</g-emoji> $\color{#8725AA}{\text{nominations}}$ </summary>
   </p>
@@ -43,7 +46,7 @@
 
 <div align="center">ㅤㅤㅤㅤ
   
-<img src="https://files.catbox.moe/3pug07.png" width="350">ㅤ 
+<img src="https://file.garden/aiRQbQoBARDpXD-M/image-0529-gradientmap.pro.png" width="350">ㅤ 
 
 
 <div align="center">
@@ -76,6 +79,8 @@ i am super awkward when speaking, especially if i have not interacted with you a
  <p align="center"
          
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31rtt5scft2pon6p5plygfjvw6zi&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=4a4f21)](https://github.com/kittinan/spotify-github-profile)
+<p align="center">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-2d7e-gradientmap.pro.png" alt="me" width="550">
 
 
 
