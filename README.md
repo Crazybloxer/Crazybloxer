@@ -65,17 +65,15 @@ ${\color{#9153A7}\text{Crazyblox　heavy　kin}}$
   <summary> <g-emoji class="g-emoji" alias="spades">🌀</g-emoji> $\color{#D28EB4}{\text{info}}$ </summary>
   <div align="center">
   </p>
-i enjoy c+h with others and I love when people do it with me. whisper to interact cuz I may not check public. if I'm already c+h with someone, still feel free to come up and cuddle with me too , i love cuddle piles so much.
-
-do not cover me unless your c+h with me or an oomf <3
+i enjoy c+h with others and I love when people do it with me. if I'm already c+h with someone, still feel free to come up and cuddle with me too , i love cuddle piles so much.
 
 I accept friend request and don't care if you send me one, even if we barely know each other!!!
 
 bodily age is sixteenn, birthday is may4th !! may the fourth be with you #starwarsday
 
-I am offtab/doing something like 99% of the time so i may not see interactions alot, so whisper to me.
-
 i am super awkward when speaking, especially if i have not interacted with you a lot or know you, more info is in rentry which is linked in my pronouns.cc or carrd!
+
+i want more oomfs who are into robloxdevs and flood escape 
    </details>
 </div>
  <p align="center"
