@@ -69,12 +69,13 @@ ${\color{#9153A7}\text{Crazyblox　heavy　kin}}$
   <div align="center">
   </p>
 i enjoy c+h with others and I love when people do it with me. if I'm already c+h with someone, still feel free to come up and cuddle with me too , i love cuddle piles so much.
-
-I accept friend request and don't care if you send me one.
+    
 
 i am super awkward when speaking, especially if i have not interacted with you a lot or know you, more info is in rentry which is linked in my pronouns.cc or carrd!
 
 i want more oomfs who are into robloxdevs and flood escape 
+
+i am an alter in a system. specifically the host, don't be weird to me alright?
    </details>
 </div>
  <p align="center"
