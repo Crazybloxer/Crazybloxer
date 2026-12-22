@@ -54,7 +54,7 @@
 
 <div align="center">
   
- ${\color{#A539CD}\text{ໃ ͝ 𓏼　crazyblox ᴏʀ our collective names.}}$ ${\color{#8725AA}\text{he/sci/it prns}}$
+ ${\color{#A539CD}\text{ໃ ͝ 𓏼　crazyblox ᴏʀ our collective names.}}$ ${\color{#8725AA}\text{she/he/sci/it prns}}$
 
 ${\color{#9153A7}\text{osdd　　𓏲ּ𝄢　　system}}$
 
