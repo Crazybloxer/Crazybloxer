@@ -76,6 +76,8 @@ i am super awkward when speaking, especially if i have not interacted with you a
 i want more oomfs who are into robloxdevs and flood escape 
 
 i am an alter in a system. specifically the host, don't be weird to me alright?
+
+also bodily 16 ok.. 
    </details>
 </div>
  <p align="center"
