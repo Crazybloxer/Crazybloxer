@@ -58,9 +58,9 @@
 
 ${\color{#9153A7}\text{osdd　　𓏲ּ𝄢　　system}}$
 
-${\color{#9153A7}\text{Crazyblox　heavy　kin}}$
+${\color{#A539CD}}\text{Crazyblox　heavy　kin}}$
 
-${\color{#9153A7}\text{Sp　549　5w6}}$
+${\color{#9153A7}\text{Sp/So　549　5w6}}$
 
 <img src="https://files.catbox.moe/e0ufqk.webp" width="80"> 
 <img src="https://files.catbox.moe/npbi5a.webp" width="80"> 
